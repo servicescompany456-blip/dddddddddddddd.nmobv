@@ -1,0 +1,1021 @@
+/* ==========================================
+   LUXURY MODEL
+   unlock.css - Part 1
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   VARIABLES
+========================== */
+
+:root{
+
+    --gold:#d4af37;
+    --gold-light:#f5d76e;
+    --gold-dark:#8f6d14;
+
+    --black:#050505;
+    --dark:#101010;
+    --card:#171717;
+    --text:#d8d8d8;
+
+    --radius:20px;
+
+    --shadow:
+    0 25px 60px rgba(0,0,0,.45);
+
+    --transition:.35s ease;
+
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--gold);
+    border-radius:30px;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    background:rgba(0,0,0,.65);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+header .container{
+
+    height:80px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:800;
+
+}
+
+.logo span{
+
+    color:var(--gold);
+
+}
+
+nav ul{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+nav a{
+
+    transition:.3s;
+
+}
+
+nav a:hover,
+nav a.active{
+
+    color:var(--gold);
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.unlock-hero{
+
+    position:relative;
+
+    height:430px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.85)),
+    url("../assets/payment-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.25);
+
+}
+
+.unlock-hero .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.premium-tag{
+
+    display:inline-block;
+
+    padding:10px 28px;
+
+    border-radius:50px;
+
+    background:rgba(212,175,55,.15);
+
+    border:1px solid var(--gold);
+
+    color:var(--gold);
+
+    margin-bottom:25px;
+
+    letter-spacing:2px;
+
+}
+
+.unlock-hero h1{
+
+    font-size:62px;
+
+    margin-bottom:18px;
+
+}
+
+.unlock-hero p{
+
+    color:#d8d8d8;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    font-size:18px;
+
+}
+
+/* ==========================
+   PREMIUM CARD
+========================== */
+
+.unlock-section{
+
+    padding:100px 0;
+
+}
+
+.unlock-card{
+
+    max-width:650px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    border-radius:25px;
+
+    padding:60px;
+
+    text-align:center;
+
+    box-shadow:var(--shadow);
+
+    border:1px solid rgba(212,175,55,.18);
+
+    transition:var(--transition);
+
+}
+
+.unlock-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:var(--gold);
+
+}
+
+.crown{
+
+    width:100px;
+
+    height:100px;
+
+    margin:0 auto 30px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(212,175,55,.12);
+
+    border:2px solid var(--gold);
+
+}
+
+.crown i{
+
+    font-size:46px;
+
+    color:var(--gold);
+
+}
+
+.unlock-card h2{
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+.price{
+
+    font-size:72px;
+
+    color:var(--gold);
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+}
+
+.unlock-card p{
+
+    color:var(--text);
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.unlock-card ul{
+
+    text-align:left;
+
+    margin:35px auto;
+
+    max-width:320px;
+
+}
+
+.unlock-card li{
+
+    margin-bottom:18px;
+
+    color:#ddd;
+
+}
+
+.unlock-card li i{
+
+    color:var(--gold);
+
+    margin-right:12px;
+
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.pay-btn{
+
+    display:inline-block;
+
+    padding:16px 45px;
+
+    background:var(--gold);
+
+    color:#111;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    transition:.35s;
+
+}
+
+.pay-btn:hover{
+
+    background:var(--gold-light);
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 35px rgba(212,175,55,.25);
+
+}
+/* ==========================================
+   LUXURY MODEL
+   unlock.css - Part 2
+==========================================*/
+
+/* ==========================
+   PAYMENT SECTION
+========================== */
+
+.payment-section{
+
+    padding:100px 0;
+
+    background:#0a0a0a;
+
+}
+
+.payment-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:#151515;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(212,175,55,.15);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+
+}
+
+.payment-box h2{
+
+    text-align:center;
+
+    font-size:38px;
+
+    margin-bottom:15px;
+
+}
+
+.payment-box p{
+
+    text-align:center;
+
+    color:#cfcfcf;
+
+    margin-bottom:35px;
+
+}
+
+.payment-card{
+
+    background:#101010;
+
+    border:1px solid rgba(212,175,55,.12);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.payment-card h3{
+
+    color:#d4af37;
+
+    margin-bottom:15px;
+
+    letter-spacing:2px;
+
+}
+
+.payment-card h1{
+
+    font-size:65px;
+
+    color:#d4af37;
+
+}
+
+/* ==========================
+   WALLET BOX
+========================== */
+
+.wallet-box{
+
+    background:#101010;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.wallet-box h4{
+
+    margin-bottom:20px;
+
+    color:#d4af37;
+
+}
+
+.wallet-address{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:15px;
+
+    background:#181818;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    word-break:break-all;
+
+}
+
+#walletText{
+
+    flex:1;
+
+    color:#d7d7d7;
+
+    font-size:15px;
+
+}
+
+#copyWallet{
+
+    border:none;
+
+    background:#d4af37;
+
+    color:#111;
+
+    padding:12px 22px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#copyWallet:hover{
+
+    transform:translateY(-3px);
+
+    background:#f4d66c;
+
+}
+
+/* ==========================
+   AFTER PAYMENT
+========================== */
+
+.after-payment{
+
+    padding:100px 0;
+
+    background:#050505;
+
+}
+
+.after-payment h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+.after-payment > .container > p{
+
+    text-align:center;
+
+    color:#cfcfcf;
+
+    margin-bottom:50px;
+
+}
+
+.steps{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-bottom:50px;
+
+}
+
+.step{
+
+    background:#151515;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border:1px solid rgba(212,175,55,.08);
+
+    transition:.35s;
+
+}
+
+.step:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#d4af37;
+
+}
+
+.step span{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#d4af37;
+
+    color:#111;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.step p{
+
+    color:#d4d4d4;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+   CONTACT BUTTONS
+========================== */
+
+.contact-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.whatsapp-btn,
+.telegram-btn{
+
+    padding:18px 35px;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.35s;
+
+    color:#fff;
+
+}
+
+.whatsapp-btn{
+
+    background:#25D366;
+
+}
+
+.telegram-btn{
+
+    background:#229ED9;
+
+}
+
+.whatsapp-btn:hover,
+.telegram-btn:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:#000;
+
+    padding:30px 0;
+
+    border-top:1px solid rgba(255,255,255,.06);
+
+}
+
+footer p{
+
+    text-align:center;
+
+    color:#9a9a9a;
+
+}
+
+/* ==========================
+   FLOATING GLOW
+========================== */
+
+.unlock-section::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    background:rgba(212,175,55,.05);
+
+    border-radius:50%;
+
+    filter:blur(100px);
+
+    top:100px;
+
+    left:-120px;
+
+    pointer-events:none;
+
+}
+
+.payment-section{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.payment-section::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+
+    height:400px;
+
+    background:rgba(212,175,55,.05);
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    bottom:-150px;
+
+    right:-150px;
+
+}
+
+/* ==========================
+   FADE ANIMATION
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.unlock-card,
+.payment-box,
+.step{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.steps{
+
+grid-template-columns:1fr;
+
+}
+
+.wallet-address{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.payment-box{
+
+padding:35px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+header .container{
+
+flex-direction:column;
+
+justify-content:center;
+
+height:100px;
+
+}
+
+nav ul{
+
+margin-top:12px;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.unlock-hero{
+
+height:320px;
+
+}
+
+.unlock-hero h1{
+
+font-size:40px;
+
+}
+
+.unlock-card{
+
+padding:40px 25px;
+
+}
+
+.price{
+
+font-size:56px;
+
+}
+
+.payment-card h1{
+
+font-size:50px;
+
+}
+
+.contact-buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.whatsapp-btn,
+.telegram-btn{
+
+width:100%;
+
+max-width:320px;
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.payment-box{
+
+padding:25px 18px;
+
+}
+
+.payment-card{
+
+padding:25px;
+
+}
+
+.wallet-box{
+
+padding:20px;
+
+}
+
+.step{
+
+padding:25px;
+
+}
+
+.unlock-card h2{
+
+font-size:28px;
+
+}
+
+.payment-box h2{
+
+font-size:30px;
+
+}
+
+.after-payment h2{
+
+font-size:30px;
+
+}
+
+}
+/* ==========================
+   REVEAL ANIMATION
+========================== */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.8s;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}

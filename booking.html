@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Book a Service | Luxury Model</title>
+
+    <link rel="stylesheet" href="css/booking.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- =========================
+        HEADER
+========================= -->
+
+<header>
+
+    <div class="container">
+
+        <a href="index.html" class="logo">
+
+            Luxury <span>Model</span>
+
+        </a>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="gallery.html">Gallery</a></li>
+
+                <li><a href="unlock.html">Unlock</a></li>
+
+                <li>
+                    <a href="booking.html" class="active">
+                        Booking
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- =========================
+        HERO
+========================= -->
+
+<section class="booking-hero">
+
+    <div class="overlay"></div>
+
+    <div class="container">
+
+        <span class="hero-tag">
+
+            PROFESSIONAL BOOKING
+
+        </span>
+
+        <h1>
+
+            Request a Booking
+
+        </h1>
+
+        <p>
+
+            Complete the form below to request a professional booking.
+            We'll review your request and contact you.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      BOOKING FORM
+========================= -->
+
+<section class="booking-section">
+
+<div class="container">
+
+<div class="booking-wrapper">
+
+<div class="booking-info">
+
+<h2>
+
+Booking Information
+
+</h2>
+
+<p>
+
+Please complete the form with accurate information.
+
+</p>
+
+<div class="info-card">
+
+<i class="fas fa-circle-check"></i>
+
+<div>
+
+<h3>
+
+Response Time
+
+</h3>
+
+<p>
+
+Usually within 24 hours.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="info-card">
+
+<i class="fas fa-user-shield"></i>
+
+<div>
+
+<h3>
+
+Privacy
+
+</h3>
+
+<p>
+
+Your information is kept confidential.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="info-card">
+
+<i class="fas fa-calendar-days"></i>
+
+<div>
+
+<h3>
+
+Availability
+
+</h3>
+
+<p>
+
+Bookings are subject to schedule confirmation.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- =========================
+      FORM
+========================= -->
+
+<div class="booking-form">
+
+<form id="bookingForm">
+
+<div class="input-group">
+
+<label>
+
+Full Name
+
+</label>
+
+<input
+type="text"
+id="fullName"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+type="tel"
+id="phone"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Country
+
+</label>
+
+<input
+type="text"
+id="country"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Professional Service
+
+</label>
+
+<select id="service" required>
+
+<option value="">
+Choose a service
+</option>
+
+<option>
+Brand Collaboration
+</option>
+
+<option>
+Photo Shoot
+</option>
+
+<option>
+Video Collaboration
+</option>
+
+<option>
+Event Appearance
+</option>
+
+<option>
+Content Creation
+</option>
+
+<option>
+Other
+</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Preferred Date
+
+</label>
+
+<input
+type="date"
+id="date"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Preferred Time
+
+</label>
+
+<input
+type="time"
+id="time"
+required>
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Additional Details
+
+</label>
+
+<textarea
+id="message"
+rows="6"
+placeholder="Describe your booking request..."
+required></textarea>
+
+</div>
+
+<button
+type="submit"
+class="submit-btn">
+
+<i class="fas fa-paper-plane"></i>
+
+Submit Booking Request
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/booking.js"></script>
+
+</body>
+
+</html>
